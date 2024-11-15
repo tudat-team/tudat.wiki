@@ -13,7 +13,7 @@ This page describes the [Nightly bump version workflow](https://github.com/tudat
 
 - The workflow is implemented as a GitHub action workflow. It runs automatically every day at a specified time (01:00 AM CET). 
 
--  The workflow lives in the master branch, but performs write actions on the develop branch. This is because GitHub requires scheduled GitHub action workflows to be implemented in the default branch. 
+-  The workflow lives in the master branch, but performs write actions on the develop branch. This is because GitHub requires scheduled GitHub action workflows to be implemented in the default branch.
 
 - **Personal Access Token**: This GitHub Actions workflow uses a personal access token to bump version, create a tag, and push the tag to tudat-feedstock repository. See [issue #232](https://github.com/tudat-team/tudat/issues/232#issuecomment-2383275161) for information on how this token is setup.
 
