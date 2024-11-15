@@ -1,5 +1,4 @@
-This page describes the Bump Version Workflow implemented for the tudat repository to automate the process of bumping the dev version number and releasing a new tudat dev conda package. 
-
+This page describes the [Nightly bump version workflow](https://github.com/tudat-team/tudat/blob/master/.github/workflows/bump_dev_version_nightly.yml) implemented for the tudat repository to automate the process of bumping the dev version number and releasing a new tudat dev conda package. 
 
 ### Workflow execution sequence
 
